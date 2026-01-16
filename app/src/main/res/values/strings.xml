@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">hewanPAM</string>
+
+    <!-- Title -->
+    <string name="beranda_awal_title">Beranda Awal</string>
+    <string name="login_title">Login</string>
+    <string name="register_title">Register</string>
+    <string name="home_title">Data Kesehatan Hewan</string>
+    <string name="entry_hewan">Tambah Data Hewan</string>
+    <string name="edit_hewan">Edit Data Hewan</string>
+    <string name="detail_hewan">Detail Data Hewan</string>
+
+    <!-- Hewan -->
+    <string name="nama_pemilik">Nama Pemilik</string>
+    <string name="nama_hewan">Nama Hewan</string>
+    <string name="jenis_hewan">Jenis Hewan</string>
+    <string name="umur_tahun">Umur (Tahun)</string>
+    <string name="jenis_kelamin">Jenis Kelamin</string>
+    <string name="status_hewan">Status Hewan</string>
+    <string name="tanggal_masuk">Tanggal Masuk</string>
+
+    <!-- perawatan -->
+    <string name="label_tanggal">Tanggal</string>
+    <string name="label_keluhan">Keluhan</string>
+    <string name="label_tindakan">Tindakan</string>
+
+    <!-- Jenis Kelamin -->
+    <string name="jk_jantan">Jantan</string>
+    <string name="jk_betina">Betina</string>
+
+    <!-- Status Hewan (SESUAI SRS & DB) -->
+    <string name="status_aktif">Aktif</string>
+    <string name="status_selesai">Selesai</string>
+
+    <!-- Perawatan (dipakai nanti) -->
+    <string name="keluhan">Keluhan</string>
+    <string name="diagnosa">Diagnosa</string>
+    <string name="tindakan">Tindakan</string>
+    <string name="biaya">Biaya (Rp)</string>
+
+    <!-- Button -->
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_hapus">Hapus</string>
+    <string name="btn_tambah">Tambah</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_logout">Logout</string>
+
+    <!-- General -->
+    <string name="empty_list_title">Belum ada data hewan</string>
+    <string name="empty_list_subtitle">Silakan tambah data melalui tombol +</string>
+    <string name="back_cd">Kembali</string>
+
+    <!-- Auth -->
+    <string name="field_username">Username</string>
+    <string name="field_password">Password</string>
+    <string name="field_confirm_password">Konfirmasi Password</string>
+    <string name="text_belum_punya_akun">Belum punya akun? Register</string>
+</resources>
